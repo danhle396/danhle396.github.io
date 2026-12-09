@@ -10,4 +10,5 @@ author_profile: true
 
 ## Certificates
 
-- <b>May 2025 – July 2025</b>: Basic FPGA Design Training Course, Basic FPGA Design with Gowin Semi Solutions
+- <b>June 2026 – September 2026</b>: Microcontroller (MCU) Programming Certification, MCU SONiX Usage Guide, Willas Electronic Vietnam Co., Ltd.
+- <b>May – July 2025; 2026</b>: Basic FPGA Design Training Course, Basic FPGA Design with Gowin Semi Solutions
