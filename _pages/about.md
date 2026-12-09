@@ -22,7 +22,8 @@ I am a fourth-year Integrated Circuit Design Engineering student seeking an FPGA
 ## Certifications & Activities
 
 - <b>2026</b>: <b>2ND RUNNER-UP</b>, FPGA & MCU Design Competition, Central Vietnam region
-- <b>May 2025 – July 2025</b>: Basic FPGA Design Training Course, Basic FPGA Design with Gowin Semi Solutions
+- <b>June 2026 – September 2026</b>: Microcontroller (MCU) Programming Certification, MCU SONiX Usage Guide, Willas Electronic Vietnam Co., Ltd.
+- <b>May – July 2025; 2026</b>: Basic FPGA Design Training Course, Basic FPGA Design with Gowin Semi Solutions
 - <b>August 2025 – October 2025</b>: Community Digital Transformation Support, Duy Xuyen, Da Nang City
   - Supported IT applications and digital transformation for the implementation of the two-tier local government model
 
@@ -32,4 +33,6 @@ I am a fourth-year Integrated Circuit Design Engineering student seeking an FPGA
 - <b>EDA Tools</b>: Gowin EDA, Icarus Verilog, Keil µVision, OpenLane
 - <b>Concepts</b>: RTL design, CNN hardware acceleration, INT8 quantization, timing constraints, self-checking testbenches
 - <b>Protocols</b>: APB, SPI, I²C, UART
+- <b>AI (Familiar)</b>: Delegating real tasks to AI and iteratively correcting the output
+- <b>AI (Learning)</b>: Designing self-verifying, reusable agent workflows that others can use
 - <b>Soft Skills</b>: Teamwork, Problem-solving, Adaptability, Communication
