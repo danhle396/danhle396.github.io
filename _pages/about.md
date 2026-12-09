@@ -13,7 +13,7 @@ I have a strong digital design foundation and a focus on Design Verification: de
 
 ## Highlights
 
-- <b>2026</b>: <b>Third Prize</b>, FPGA & MCU Design Competition, Central Vietnam (Giải Ba, Cuộc thi thiết kế FPGA & MCU khu vực miền Trung 2026).
+- <b>2026</b>: <b>2ND RUNNER-UP</b>, FPGA & MCU Design Competition, Central Vietnam (Giải Ba, Cuộc thi thiết kế FPGA & MCU khu vực miền Trung 2026).
 
 ## Interests
 

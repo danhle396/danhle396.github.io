@@ -6,7 +6,7 @@ author_profile: true
 
 ## Awards
 
-- <b>2026</b>: <b>Third Prize</b>, FPGA & MCU Design Competition, Central Vietnam
+- <b>2026</b>: <b>2ND RUNNER-UP</b>, FPGA & MCU Design Competition, Central Vietnam
   - Giải Ba, Cuộc thi thiết kế FPGA & MCU khu vực miền Trung 2026
 
 ## Certificates
