@@ -12,6 +12,7 @@ I am a fourth-year Integrated Circuit Design Engineering student seeking an FPGA
 ## Projects
 
 - <b>2026</b>: Wearable Fall Detection with a 1D-CNN Accelerator on FPGA. See [Projects](/projects/).
+- <b>2026</b>: RISC-V RV32IMC SoC with a 5-Stage Pipeline and Branch Prediction. See [Projects](/projects/).
 
 ## Education
 
