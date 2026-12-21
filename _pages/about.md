@@ -30,9 +30,9 @@ I am a fourth-year Integrated Circuit Design Engineering student seeking an FPGA
 ## Technical Skills
 
 - <b>Languages</b>: Verilog, SystemVerilog, C, C++, Python
-- <b>EDA Tools</b>: Gowin EDA, Icarus Verilog, Keil µVision, OpenLane
+- <b>EDA Tools</b>: Gowin EDA, Icarus Verilog, Keil µVision, OpenLane, Quartus, GTKWave, Spike
 - <b>Concepts</b>: RTL design, CNN hardware acceleration, INT8 quantization, timing constraints, self-checking testbenches
-- <b>Protocols</b>: APB, SPI, I²C, UART
+- <b>Protocols</b>: Wishbone, APB, SPI, I²C, UART
 - <b>AI (Familiar)</b>: Delegating real tasks to AI and iteratively correcting the output
 - <b>AI (Learning)</b>: Designing self-verifying, reusable agent workflows that others can use
 - <b>Soft Skills</b>: Teamwork, Problem-solving, Adaptability, Communication
